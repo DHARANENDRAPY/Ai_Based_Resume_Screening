@@ -1,0 +1,62 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Test data (large PDFs — do not commit) ──────────────────
+test_resumes/
+
+# Virtual Environment
+backend/venv/
+venv/
+env/
+.env.bak
+
+# ── SECRETS — NEVER COMMIT ──────────────────────────────────
+backend/.env
+.env
+
+# ── Database ────────────────────────────────────────────────
+backend/hireai.db
+*.db
+*.sqlite3
+
+# ── Uploaded Resumes ────────────────────────────────────────
+backend/uploads/
+uploads/
+
+# ── ML Models (large binary files — regenerate with train) ──
+backend/models/ml_model.pkl
+backend/models/tfidf_vectorizer.pkl
+backend/models/label_encoder.pkl
+*.pkl
+
+# ── Node / Frontend ─────────────────────────────────────────
+node_modules/
+dist/
+.next/
+.cache/
+
+# ── IDE / OS ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# ── Misc ────────────────────────────────────────────────────
+*.bak
+*.swp
+*.tmp
